@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f162b90c0d14d5588e34400d",
+  "owner": "fdhmjypmcdw",
+  "repo": "page-c19d5a606b6d5fc88040b42a",
+  "title": "闲鱼网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c19d5a606b6d5fc88040b42a",
+      "a": "闲鱼网络",
+      "b": "机场官网线路发布页",
+      "entity": "闲鱼网络",
+      "brand": "闲鱼网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cd3c441178a0c6f0a22c0ea7101aa4a3010852598b3ac231f7f071f5664bff07",
+      "content": {
+        "primary_entity": "闲鱼网络",
+        "keyword1": "闲鱼网络",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档方案，月付与年付可选，覆盖 100GB 到 1000GB 流量及 3 到 20 台设备在线需求，面向流媒体解锁、游戏加速与团队协作场景，可依据设备数量与订阅周期灵活挑选。",
+          "AI_HERO_SUBTITLE": "闲鱼网络三档套餐灵活选",
+          "AI_HERO_INTRO": "闲鱼网络提供基础版、旗舰版、团队版三档订阅，流量从每月 100GB 到 1000GB，支持 3 至 20 台设备同时在线，适配流媒体、游戏与团队多设备使用场景，可按需选择月付或年付方案。",
+          "AI_VISUAL_TITLE": "闲鱼网络套餐速览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队需求",
+          "AI_HIGHLIGHT_2": "月流量 100GB 起，最高 1000GB",
+          "AI_HIGHLIGHT_3": "年付可省，长期使用更划算",
+          "AI_FEATURES_INTRO": "从流量、设备数量与订阅周期三个维度梳理闲鱼网络的适用场景。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合日常浏览，旗舰版 300GB 满足追剧游戏，团队版 1000GB 支持多设备协同。",
+          "AI_FEATURE_TITLE_2": "看设备数量",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，根据手机、电脑、平板总数选择对应套餐。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供月付与年付选项，年付价格更实惠，长期使用可选按年订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备可搭配对应客户端，导入订阅后即可使用闲鱼网络服务。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备上限与节点权限上逐级提升，结合使用人数与场景选择。",
+          "AI_GUIDE_TITLE": "三步配置指南",
+          "AI_GUIDE_INTRO": "从选择套餐到客户端配置，按步骤完成闲鱼网络订阅设置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路特性，确认常用设备在覆盖范围内。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照对应客户端的使用文档导入订阅链接，完成连接设置后即可使用。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "闲鱼网络支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台同时在线。手机、电脑等常见设备可按对应客户端导入订阅使用。",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_2": "三档套餐均提供月付与年付，年付价格更实惠。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可考虑年付。",
+          "AI_FAQ_QUESTION_3": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。若流量不足可升级至更高档套餐，或根据实际使用量调整订阅周期。",
+          "AI_FAQ_QUESTION_4": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_ANSWER_4": "旗舰版流量提升至 300GB，支持 5 台设备，提供全节点原生流媒体解锁与 IPLC 专线游戏加速优化，并含 7x24 优先工单支持。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量，支持 20 台设备同时在线，提供 VIP 专属高带宽节点与企业定制路由选项，适合多人协作或小型团队使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松上网",
+          "AI_CLOSING_TEXT": "根据流量与设备数量挑选合适套餐，按客户端文档完成订阅配置即可开始使用闲鱼网络。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ytlanmei.cn",
+    "host": "ytlanmei.cn"
+  },
+  "file_hashes": {
+    "index.html": "c54344f8a2f5030de537f638af063f141de30e14bfb45cbb6dcee1bb7ccf23a0",
+    "sitemap.xml": "e38dd98d1867f816db5ce9b2dfd7087c387d01ce1f30991370a1d86015b76398",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e2d832854ef8ea0ba6c55b0313c53730377a69198efa2101cc4f32f6fafea197",
+    "robots.txt": "f3e48b5dbf565e94348c4e56097beb9da550b19fa7b96c26d38f10b14fa7a0ed",
+    "c6aa78732b64d421e8e0892e852406c5.txt": "60e8f7e9947c7925af495e0881c287da79d0615046720cd452e8b1e30c422c43"
+  },
+  "revision": "bc4e45fc287709af4c343560a97d204298eb7bb6f001074739ef298772cbc1a9"
+}
